@@ -1,0 +1,3 @@
+/home/pengguozhi/Desktop/addNumber/build/CMakeFiles/main.dir
+/home/pengguozhi/Desktop/addNumber/build/CMakeFiles/edit_cache.dir
+/home/pengguozhi/Desktop/addNumber/build/CMakeFiles/rebuild_cache.dir
